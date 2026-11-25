@@ -1,6 +1,8 @@
 import os
 import zipfile
 
+import utils.transport
+import utils.session
 def create_docx(filename, content_paragraphs):
     # XML structures for standard docx
     content_types = """<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
